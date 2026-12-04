@@ -1,6 +1,6 @@
 # 02-live-evolve
 
-MiniMax-M3 propose → safe rebind of `score` → verify closed form.
+MiniMax-M4 propose → safe rebind of `score` → verify closed form.
 
 ```bash
 source ./scripts/env-minimax.sh

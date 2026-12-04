@@ -16,7 +16,7 @@ residuals are co-pressured in the same continuous run (“左右仓库实时进�
 
 | Role | Who | When |
 |------|-----|------|
-| **Controller** | MiniMax-M3 (`scripts/llm_controller.py`) | 1 call / project generation after observe |
+| **Controller** | MiniMax-M4 (`scripts/llm_controller.py`) | 1 call / project generation after observe |
 | **Actuator** | Unify scripts + Aura runtime | Patch sandbox, run smoke + load-sim, git |
 | **Plant** | `lib/kv.aura` + `lib/kv-engine.aura` | Correctness floor + adaptive engine |
 | **Load** | `tests/load-sim.aura` | Workload profiles + LOAD / FITNESS lines |

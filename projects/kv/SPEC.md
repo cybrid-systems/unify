@@ -141,5 +141,5 @@ Real-time = same `evolve.sh` cycle (or sibling step), shared journal of host vs 
 
 - Prefer pure Aura; meter escapes  
 - Export-before-define form order  
-- MiniMax-M3 only for LLM control  
+- MiniMax-M4 only for LLM control  
 - No commit spam on no-gain / timeout (soft-reject)  

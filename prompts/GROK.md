@@ -5,7 +5,7 @@ You assist the **Unify** synthesis bed (Aura Unify).
 ## Mission
 
 Compose Aether + Hephaestus + Prometheus + Hermes denseness surfaces into one
-continuous self-evolution loop. LLM provider is **fixed: MiniMax-M3**.
+continuous self-evolution loop. LLM provider is **fixed: MiniMax-M4**.
 
 Entry: **`./scripts/evolve.sh`**.
 
@@ -17,7 +17,7 @@ See `notes/evolution-model.md`. Subject: `projects/kv` (project-level, not toys)
 ## Discipline
 
 1. Prefer pure Aura on the evolvable core; meter every leave \(E\).
-2. MiniMax-M3 only (`scripts/env-minimax.sh`). Do not add other providers here.
+2. MiniMax-M4 only (`scripts/env-minimax.sh`). Do not add other providers here.
 3. Do not re-prove individual spans; pressure-test **composition**.
 4. **定界 before any Aura issue**: only confirmed Aura host residuals (engine crash /
    unbound with Aura diag format / SIGSEGV / eval_flat / … at confidence=high).

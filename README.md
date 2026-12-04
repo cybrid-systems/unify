@@ -1,6 +1,6 @@
 # Unify
 
-**Cross-span synthesis bed for Aura Unify** — compose the four denseness spans and run a continuous self-evolution loop with **MiniMax-M3 only**.
+**Cross-span synthesis bed for Aura Unify** — compose the four denseness spans and run a continuous self-evolution loop with **MiniMax-M4 only**.
 
 | Span | Role in synthesis |
 |------|-------------------|
@@ -13,13 +13,13 @@ Unify is **not** a fifth theoretical subspace. It answers:
 
 > Can the same basis \(V_A\) host a single long-running system that **thinks, mutates, measures, and coordinates** — and when the *host* breaks, file a reproducible issue against Aura?
 
-## Fixed LLM: MiniMax-M3
+## Fixed LLM: MiniMax-M4
 
-Unify **only** uses MiniMax-M3 (OpenAI-compatible):
+Unify **only** uses MiniMax-M4 (OpenAI-compatible):
 
 | Env | Value |
 |-----|--------|
-| `LLM_MODEL` | `MiniMax-M3` |
+| `LLM_MODEL` | `MiniMax-M4` |
 | `LLM_BASE_URL` | `https://api.minimaxi.com/v1` |
 | Key file | `~/code/keys/minimax` |
 
@@ -35,7 +35,7 @@ No DeepSeek / multi-provider matrix in this repo by policy.
 unify/
 ├── examples/
 │   ├── 01-offline-compose/   # sibling smokes + in-process four-span compose
-│   ├── 02-live-evolve/       # MiniMax-M3 propose → mutate → verify (short N)
+│   ├── 02-live-evolve/       # MiniMax-M4 propose → mutate → verify (short N)
 │   └── 03-git-host-probe/    # Aura git-* (libgit2) + residual classify
 ├── lib/                      # measure, loop, host, compose (export-before-require)
 ├── scripts/
