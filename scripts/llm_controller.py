@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LLM as evolution *controller* (MiniMax-M3).
+"""LLM as evolution *controller* (MiniMax-M4).
 
 Roles (one call, structured sections):
   1. REVIEW   — what works / what's broken relative to SPEC + tests
@@ -34,7 +34,7 @@ def chat(system: str, user: str, temperature: float = 0.35) -> str:
     """Call MiniMax with long timeout + retries (codebases grow → slow generations)."""
     key = load_key()
     base = os.environ.get("LLM_BASE_URL", "https://api.minimaxi.com/v1").rstrip("/")
-    model = os.environ.get("LLM_MODEL", "MiniMax-M3")
+    model = os.environ.get("LLM_MODEL", "MiniMax-M4")
     timeout = int(os.environ.get("UNIFY_LLM_TIMEOUT", "480"))  # seconds
     retries = int(os.environ.get("UNIFY_LLM_RETRIES", "3"))
     payload = {

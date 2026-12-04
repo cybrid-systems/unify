@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# MiniMax-M3 only — Unify fixed provider policy.
+# MiniMax-M4 only — Unify fixed provider policy.
 #
 #   source ./scripts/env-minimax.sh
 #   ./scripts/run-aura.sh examples/02-live-evolve/main.aura
@@ -24,7 +24,7 @@ unset _raw
 
 # Fixed — do not override to other providers in this repo.
 export LLM_BASE_URL="https://api.minimaxi.com/v1"
-export LLM_MODEL="MiniMax-M3"
+export LLM_MODEL="MiniMax-M4"
 export UNIFY_LIVE="${UNIFY_LIVE:-1}"
 
 echo "env-minimax: LLM_MODEL=$LLM_MODEL LLM_BASE_URL=$LLM_BASE_URL UNIFY_LIVE=$UNIFY_LIVE key=set"

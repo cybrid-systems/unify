@@ -1,6 +1,6 @@
 ; examples/02-live-evolve/main.aura
 ;
-; Synthesis loop: install score=double → MiniMax-M3 (or forced BODY) → triple.
+; Synthesis loop: install score=double → MiniMax-M4 (or forced BODY) → triple.
 ;
 ;   source ./scripts/env-minimax.sh
 ;   ./scripts/run-aura.sh examples/02-live-evolve/main.aura
@@ -12,7 +12,7 @@
 
 (unify:stats-reset!)
 
-(display "=== Unify 02-live-evolve: MiniMax-M3 synthesis loop ===")
+(display "=== Unify 02-live-evolve: MiniMax-M4 synthesis loop ===")
 (newline)
 (display "unify:min-version=")
 (display unify:min-version)

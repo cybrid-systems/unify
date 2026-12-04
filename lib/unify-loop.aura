@@ -1,4 +1,4 @@
-; lib/unify-loop.aura — synthesis closed loop (MiniMax-M3 propose edge)
+; lib/unify-loop.aura — synthesis closed loop (MiniMax-M4 propose edge)
 ; Subject: score (lambda) — Aether-style; verified closed-form samples.
 ; Form order: export before require.
 
@@ -75,7 +75,7 @@
        (= (unify:observe-score 0) 0)
        (= (unify:observe-score 4) 12)))
 
-; MiniMax-M3 only — env set by scripts/env-minimax.sh
+; MiniMax-M4 only — env set by scripts/env-minimax.sh
 (define (unify:propose-body!)
   (unify:stats-bump! "proposes")
   (unify:escape-note! 30)

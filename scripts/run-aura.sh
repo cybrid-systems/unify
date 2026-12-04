@@ -39,9 +39,9 @@ if [[ ! -f "$SRC" ]]; then
   exit 1
 fi
 
-# MiniMax-M3 is the only allowed live model for Unify.
+# MiniMax-M4 is the only allowed live model for Unify.
 if [[ -n "${LLM_API_KEY:-}" ]]; then
-  export LLM_MODEL="${LLM_MODEL:-MiniMax-M3}"
+  export LLM_MODEL="${LLM_MODEL:-MiniMax-M4}"
   export LLM_BASE_URL="${LLM_BASE_URL:-https://api.minimaxi.com/v1}"
 fi
 

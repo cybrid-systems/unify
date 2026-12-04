@@ -166,7 +166,7 @@ if os.path.isfile(key_file) and os.environ.get("UNIFY_EVOLVE_LLM", "1") == "1":
         ),
     }
     payload = {
-        "model": os.environ.get("LLM_MODEL", "MiniMax-M3"),
+        "model": os.environ.get("LLM_MODEL", "MiniMax-M4"),
         "temperature": 0.7,
         "messages": [
             {"role": "system", "content": "You explore pure-Aura denseness. One line BODY|(lambda ...) only. No markdown."},
